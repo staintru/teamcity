@@ -104,13 +104,12 @@ git checkout -b feature/add_reply
 Изменения в коде
 
 - В `Welcomer.java` добавлен метод:
-
   ``` java
 public String getHunterReply() {
     return "The hunter is watching.";
 }
   ```
-  
+
 - В `WelcomerTest.java` добавлен тест:
 
   ``` java
@@ -120,6 +119,7 @@ public void testHunterReply() {
     assertTrue(welcomer.getHunterReply().contains("hunter"));
 }
   ```
+
 
 12. Сделайте push всех изменений в новую ветку репозитория.
 
