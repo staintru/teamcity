@@ -105,7 +105,7 @@ git checkout -b feature/add_reply
 
 - В `Welcomer.java` добавлен метод:
 
-  ```java
+  ``` java
 public String getHunterReply() {
     return "The hunter is watching.";
 }
@@ -113,7 +113,7 @@ public String getHunterReply() {
   
 - В `WelcomerTest.java` добавлен тест:
 
-  ```java
+  ``` java
 @Test
 public void testHunterReply() {
     Welcomer welcomer = new Welcomer();
