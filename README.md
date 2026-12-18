@@ -170,6 +170,9 @@ git push --set-upstream origin feature/add_reply
 - Ветка `feature/add_reply` создана, метод и тест добавлены, push выполнен, merge в `master` выполнен.
 - Конфигурация TeamCity мигрирована в репозиторий (`.teamcity/settings.kts`, `pom.xml`).
 
+![Nexus](./22.png)
+
+
 19. В ответе пришлите ссылку на репозиторий.
 
  **Актуальная конфигурация в репозитории:** [https://github.com/staintru/example-teamcity]
