@@ -102,13 +102,17 @@ git checkout -b feature/add_reply
 ### Решение 10 и 11
 
 Изменения в коде
+
 - В `Welcomer.java` добавлен метод:
+
   ```java
 public String getHunterReply() {
     return "The hunter is watching.";
 }
   ```
+  
 - В `WelcomerTest.java` добавлен тест:
+
   ```java
 @Test
 public void testHunterReply() {
